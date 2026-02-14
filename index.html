@@ -137,7 +137,7 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content p-4">
                 <h1 style="font-size: 2rem;">💋 It's Official!</h1>
-                <img src="/images/giphy.gif" alt="Love">
+                <img src="images/giphy.gif" alt="Love">
                 <p style="font-style: italic;">Found my home in you. To a lifetime of us! 🥂🌹</p>
 
                 <button type="button" class="btn btn-outline-danger rounded-pill" data-bs-dismiss="modal">Close</button>
@@ -152,27 +152,27 @@
         const yesBtn = document.getElementById("yesBtn");
         const noBtn = document.getElementById("noBtn");
         const valModal = new bootstrap.Modal(document.getElementById('valModal'));
-        const card = document.querySelector(".card"); // Card ko select kiya
+        const card = document.querySelector(".card"); 
 
-        // Yes click handle
+        
         yesBtn.addEventListener("click", () => {
             valModal.show();
             shootConfetti();
         });
 
-        // Nope button movement logic
+       
         noBtn.addEventListener("mouseover", moveButton);
         noBtn.addEventListener("touchstart", (e) => {
-            e.preventDefault(); // Mobile par click hone se pehle hi move kar jaye
+            e.preventDefault(); 
             moveButton();
         });
 
         function moveButton() {
             let x, y;
 
-            // Check if Mobile (Screen width less than 768px)
+         
             if (window.innerWidth < 768) {
-                // Mobile: Sirf card ke boundaries ke andar move karega
+                
                 const padding = 20;
                 const maxX = card.clientWidth - noBtn.clientWidth - padding;
                 const maxY = card.clientHeight - noBtn.clientHeight - padding;
@@ -181,7 +181,7 @@
                 x = Math.random() * maxX - (card.clientWidth / 4);
                 y = Math.random() * maxY - (card.clientHeight / 4);
             } else {
-                // Desktop: Puri screen par kahin bhi bhagega
+               
                 x = Math.random() * (window.innerWidth - 100) - (window.innerWidth / 2 - 50);
                 y = Math.random() * (window.innerHeight - 100) - (window.innerHeight / 2 - 50);
             }
@@ -213,5 +213,6 @@
     </script>
 
 </body>
+
 
 </html>
